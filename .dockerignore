@@ -1,0 +1,17 @@
+#dependency folder
+node_modules
+npm-debug.log
+
+#environtment files
+.env
+
+#os /editor junk
+.DS_Store
+.vscode
+*.log
+*.swp
+.idea
+
+# git
+.git
+.gitignore
